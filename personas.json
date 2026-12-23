@@ -214,5 +214,14 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "dana",
+    "platform": "web",
+    "profile": "Retired school secretary, 63, in Ohio, gets several scam calls a week, careful but not technical.",
+    "goal": "Check whether a number that just called is a scam, then log the call so there is a record of it.",
+    "locale": "en-US",
+    "geo": [39.9612, -82.9988],
+    "device": {"name": "iPhone 15, Safari (WebKit)", "emulate": "iPhone 15", "theme": "light"}
   }
 ]
